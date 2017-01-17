@@ -67,4 +67,7 @@ Calls are made to the ESI service using the `invoke()` method in an `Eseye` obje
 string $method, string $uri, array $uri_data = []
 ```
 
-First we provide the method (eg: `GET`, `POST`, `PUT`, `DELETE`), next the URI as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the data to place in URI values as an array.
+First we provide the method (eg: `GET`, `POST`, `PUT`, `DELETE`), next the URI as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the data to place in URI values as an array. In the case of the URI `/characters/{character_id}/`, the second array is simply `['character_id' => 1477919642]` so that the `character_id` is replaced with the one in question.
+
+## the response
+The result of this call, when we `var_dump` it should be: 
