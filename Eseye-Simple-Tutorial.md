@@ -1,1 +1,8 @@
+![SeAT](http://i.imgur.com/aPPOxSK.png)
 # Eseye Simple Tutorial
+This page will walk through a simple example of using [Eseye](https://github.com/eveseat/eseye). It is assumed that you have [composer](https://getcomposer.org/) installed and ready to use as this is the recommended way of getting [Eseye](https://github.com/eveseat/eseye).
+
+## installation
+Installation of [Eseye](https://github.com/eveseat/eseye) should be really simple. If this is a completely new project, or an existing one, it should be as easy as running `composer require eveseat/eseye`. This will either create or update your existing `composer.json` to include the library, and them proceed to install the dependencies for you.
+
+![composer](http://i.imgur.com/dFGy3TZ.png)
