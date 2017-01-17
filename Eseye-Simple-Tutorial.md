@@ -44,7 +44,7 @@ $authentication = new \Seat\Eseye\Containers\EsiAuthentication([
 ]);
 ```
 
-Great. Finally, we instantiate a new `Eseye` instance with the authentication information as argument:
+Great. We instantiate a new `Eseye` instance with the authentication information as argument:
 
 ```php
 $esi = new \Seat\Eseye\Eseye($authentication);
