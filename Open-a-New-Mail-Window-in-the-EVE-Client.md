@@ -1,7 +1,5 @@
 ![SeAT](http://i.imgur.com/aPPOxSK.png)
 # Open a New Mail Window in the EVE Client
-Yep. ESI allows you to do this! :D
-
 This article aims to show you how to structure your Eseye call to achieve this!
 
 ## the swagger definition
@@ -17,4 +15,31 @@ On the EVE Swagger Interface, the endpoint to open a prepared email in the EVE C
   "to_corp_or_alliance_id": 0,
   "to_mailing_list_id": 0
 }
+```
+
+Nice and easy really. In the case of the Eseye library, the only thing that _might_ be tricky is getting the array properly formatted in the `setBody()` method. Lets take a look at an example.
+
+## the `newmail` body
+In the case of the example, I only want to send this eve mail to myself with a body and a subject so I am only going to be setting those keys. You can ofc set all the others too if you want. So, the json version of the keys I am going to be setting is:
+
+```json
+{
+  "body": "string",
+  "recipients": [
+    0
+  ],
+  "subject": "string"
+}
+```
+
+In PHP, well, this array is _very_ similar
+
+```php
+[
+    'body' => 'string',
+    'recipients' => [
+        0
+    ],
+    'subject' => 'string'
+]
 ```
