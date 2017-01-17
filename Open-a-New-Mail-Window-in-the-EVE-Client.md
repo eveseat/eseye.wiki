@@ -32,14 +32,29 @@ In the case of the example, I only want to send this eve mail to myself with a b
 }
 ```
 
-In PHP, well, this array is _very_ similar
+In PHP, well, this array is _very_ similar. The payload I want to send will therefore be:
 
 ```php
 [
-    'body' => 'string',
+    'body' => 'This is the body that I want in the EVE Mail',
     'recipients' => [
-        0
+        1477919642
     ],
-    'subject' => 'string'
+    'subject' => 'ESI initiated EVE Mail :D'
 ]
 ```
+
+## the eseye call
+We now know what the payload should look like; lets convert that into something Eseye will handle for us!
+
+```php
+$esi->setBody([
+    'body' => 'This is the body that I want in the EVE Mail',
+    'recipients' => [
+        1477919642
+    ],
+    'subject' => 'ESI initiated EVE Mail :D'
+])->invoke('post', '/ui/openwindow/newmail/');
+```
+
+Thats it! As the call gets invoked, you should see a new evemail window pop up in your client with the content you specified ;)
