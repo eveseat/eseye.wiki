@@ -22,4 +22,4 @@ What this really means for an API consumer, is that you need to get that refresh
 # getting started
 Before you get started with making any API calls, it is *highly* advisable that you head over to the official Swagger documentation site for ESI at [https://esi.tech.ccp.is](https://esi.tech.ccp.is). When you look at an endpoint, take special note of the **HTTP METHOD** used, the **Route** as well as the specific parameter **Types** needed for any call. It is the combination of these values that will allow you to make calls using [Eseye](https://github.com/eveseat/eseye).
 
-Once you have a firm understanding of this, head over to the [Eseye-Simple-Tutorial](Eseye-Simple-Tutorial) section for an example of how to use the library itself.
+Once you have a firm understanding of this, head over to the [Eseye Simple Tutorial](Eseye-Simple-Tutorial) section for an example of how to use the library itself.
