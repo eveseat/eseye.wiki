@@ -16,4 +16,4 @@ What this really means for an API consumer, is that you need to get that refresh
 [Eseye](https://github.com/eveseat/eseye) includes a small helper that will allow you to easily generate a refresh tokens.
 
 # getting started
-Before you get started with making any API calls, it is *highly* advisable that you head over to the official Swagger documentation site for ESI. [https://esi.tech.ccp.is](https://esi.tech.ccp.is). When you look at an endpoint, take special note of the *HTTP METHOD* used, the *Route* as well as the specific parameter *Types* needed for any call.
+Before you get started with making any API calls, it is *highly* advisable that you head over to the official Swagger documentation site for ESI at [https://esi.tech.ccp.is](https://esi.tech.ccp.is). When you look at an endpoint, take special note of the **HTTP METHOD** used, the **Route** as well as the specific parameter **Types** needed for any call.
