@@ -22,7 +22,7 @@ We will use these by:
 - Make some calls :D
 
 ## finally, some code
-So lets start. As mentioned in the previous section, we need to have the autoloader included and the Client ID and Secret Key ready. Lets do that.
+So lets start. As mentioned in the previous section, we need to have the autoloader included and the Client ID, Secret Key and refresh token ready. Lets do that.
 
 ```php
 <?php
@@ -32,4 +32,20 @@ include 'vendor/autoload.php';
 $client_id = 'client_id_string';
 $secret_key = 'secret_key_string';
 $refresh_token = 'refresh_token_string';
+```
+
+Next, we instantiate a new `EsiAuthentication` instance with our values:
+
+```php
+$authentication = new \Seat\Eseye\Containers\EsiAuthentication([
+    'client_id'     => $client_id,
+    'secret'        => $secret_key,
+    'refresh_token' => $refresh_token,
+]);
+```
+
+Great. Finally, we instantiate a new `Eseye` instance with the authentication information as argument:
+
+```php
+$esi = new \Seat\Eseye\Eseye($authentication);
 ```
