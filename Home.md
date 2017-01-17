@@ -7,6 +7,8 @@ In case you missed it, CCP recently announced and are building a [new API for EV
 
 [Eseye](https://github.com/eveseat/eseye) aims to be a generic PHP wrapper around ESI, aiming to make the life of an API consumer a lot easier by automatically handling the access_token renewal, caching responses correctly (using multiple, extendable cache providers) and minimizing the amount of errors that can occur.
 
+The library also aims to be relatively generic, meaning that it will not necessarily need an update should a new API endpoint be introduced, or an existing one changed.
+
 ## authentication
 One of the key things that is different in ESI when compared to the old XML based API is how authentication is handled. Previously, you would go and generate an API key pair for use in third party tools. These tools would then use this key pair to make API requests as needed.
 
