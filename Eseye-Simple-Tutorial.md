@@ -67,7 +67,13 @@ Calls are made to the ESI service using the `invoke()` method on an `Eseye` obje
 string $method, string $uri, array $uri_data = []
 ```
 
-First we provide the method (eg: `GET`, `POST`, `PUT`, `DELETE`), next the URI as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the data to place in URI values as an array. In the case of the URI `/characters/{character_id}/`, the second array is simply `['character_id' => 1477919642]` so that the `character_id` in the URI is replaced with 1477919642.
+This can also be seen as:
+
+```php
+$esi->invoke($method, $uri, $uri_data)`;
+```
+
+First we provide the `$method` (eg: `GET`, `POST`, `PUT`, `DELETE`), next the `$uri` as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the `$uri_data` to place in URI values as an array. In the case of the URI `/characters/{character_id}/`, the second array is simply `['character_id' => 1477919642]` so that the `character_id` in the URI is replaced with 1477919642.
 
 To summarise; the definition according to ESI is using the `GET` method on the  `/characters/{character_id}/` uri. Considering what we just learnt about the `invoke()` method, it is then safe to assume that this will translate to:
 
