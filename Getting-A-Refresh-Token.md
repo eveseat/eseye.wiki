@@ -15,3 +15,9 @@ Next, browse to the url mentioned in the output (http://127.0.0.1:9009 in my exa
 
 ![landing](http://i.imgur.com/MuTFbCw.png)
 
+## create the application on the developers site
+Great. As you can see, we need the Client ID and Secret Key. These can be obtained by creating a new application on the [EVE Online Developers](https://developers.eveonline.com/applications/create) site. When you create the application, make sure you tick **Authenticated API Access** so that you can pick the scopes you want for your application.
+
+You will also need to provide the callback url on the developers site. This url is auto generated for you on the token generator page. So, just copy and page that one in. An example url is: `http://127.0.0.1:9009/index.php?action=eveonlinecallback`
+
+![exampleapp](http://i.imgur.com/vTuGfLe.png)
