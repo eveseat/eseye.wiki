@@ -71,17 +71,11 @@ The above example in a full scripted context:
 
 include 'vendor/autoload.php';
 
-$client_id = 'client_id_string';
-$secret_key = 'secret_key_string';
-$refresh_token = 'refresh_token_string';
-
-$authentication = new \Seat\Eseye\Containers\EsiAuthentication([
-    'client_id'     => $client_id,
-    'secret'        => $secret_key,
-    'refresh_token' => $refresh_token,
-]);
-
-$esi = new \Seat\Eseye\Eseye($authentication);
+$esi = new \Seat\Eseye\Eseye(new \Seat\Eseye\Containers\EsiAuthentication([
+    'client_id'     => 'client_id_string',
+    'secret'        => 'secret_key_string',
+    'refresh_token' => 'refresh_token_string',
+]));
 
 $esi->setBody([
     'body' => 'This is the body that I want in the EVE Mail',
