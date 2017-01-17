@@ -58,7 +58,7 @@ $character_info = $esi->invoke('get', '/characters/{character_id}/', [
 ]);
 ```
 
-Ok, lets go through that one in a little more detail.
+Ok maybe that was a little fast ;) Lets go through that one in a little more detail.
 
 ## the `invoke()` call
 Calls are made to the ESI service using the `invoke()` method in an `Eseye` object. The `invoke()` method accepts 3 arguments as described below (or [this](https://github.com/eveseat/eseye/blob/master/src/Eseye.php#L248) line of code):
@@ -66,3 +66,5 @@ Calls are made to the ESI service using the `invoke()` method in an `Eseye` obje
 ```php
 string $method, string $uri, array $uri_data = []
 ```
+
+First we provide the method (eg: `GET`, `POST`, `PUT`, `DELETE`), next the URI as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the data to place in URI values as an array.
