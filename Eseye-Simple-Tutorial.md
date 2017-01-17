@@ -73,9 +73,11 @@ This can also be seen as:
 $esi->invoke($method, $uri, $uri_data)`;
 ```
 
-First we provide the `$method` (eg: `GET`, `POST`, `PUT`, `DELETE`), next the `$uri` as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the `$uri_data` to place in URI values as an array. In the case of the URI `/characters/{character_id}/`, the second array is simply `['character_id' => 1477919642]` so that the `character_id` in the URI is replaced with 1477919642.
+First we provide the `$method` (eg: `GET`, `POST`, `PUT`, `DELETE`), next the `$uri` as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the `$uri_data` to place in URI values as an array. In the case of the URI `/characters/{character_id}/`, the second array is simply `['character_id' => 1477919642]` so that the `character_id` in the URI is replaced with 1477919642. If the endpoint does not require values in the URI, then the third argument can just be left out.
 
-To summarise; the definition according to ESI is using the `GET` method on the  `/characters/{character_id}/` uri. Considering what we just learnt about the `invoke()` method, it is then safe to assume that this will translate to:
+_NOTE_: It is also possible to set query string and body values using `->setQueryString()` and `->setBody()` respectively.
+
+So to summarise; the definition according to ESI is using the `GET` method on the  `/characters/{character_id}/` URI. Considering what we just learnt about the `invoke()` method, it is then safe to assume that this will translate to:
 
 ```php
 $esi->invoke('get', '/characters/{character_id}/', ['character_id' => 1477919642]);
@@ -83,4 +85,37 @@ $esi->invoke('get', '/characters/{character_id}/', ['character_id' => 1477919642
 
 ## the response
 When the call is made, the variable `$character_info` in our example will contain the response that we can use to extract data. The response itself is a PHP object, where you can extract values just as if you were working with class properties.
-For example; to get the 
+For example; to get the name from the data that is now in `$character_info`, we would simply get it by using:
+
+```php
+$name = $character_info->name;
+```
+
+## full example script
+With all of that said, a full example as described above would therefore be:
+
+```php
+<?php
+
+// Eseye - Simple Tutorial
+
+include 'vendor/autoload.php';
+
+$client_id = 'client_id_string';
+$secret_key = 'secret_key_string';
+$refresh_token = 'refresh_token_string';
+
+$authentication = new \Seat\Eseye\Containers\EsiAuthentication([
+    'client_id'     => $client_id,
+    'secret'        => $secret_key,
+    'refresh_token' => $refresh_token,
+]);
+
+$esi = new \Seat\Eseye\Eseye($authentication);
+
+$character_info = $esi->invoke('get', '/characters/{character_id}/', [
+    'character_id' => 1477919642,
+]);
+
+echo $character_info->name;
+```
