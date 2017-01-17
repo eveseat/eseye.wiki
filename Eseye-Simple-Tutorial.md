@@ -50,7 +50,7 @@ Great. We instantiate a new `Eseye` instance with the authentication information
 $esi = new \Seat\Eseye\Eseye($authentication);
 ```
 
-This leaves us with an ESI instance in the `$esi` variable ready to make calls with! Lets make a call now to get some character information.
+This leaves us with an ESI instance in the `$esi` variable ready to make calls with! Lets make a call now to get some character information. For reference, the call itself is described on the EVE Swagger Interface [here](https://esi.tech.ccp.is/latest/#!/Character/get_characters_character_id).
 
 ```php
 $character_info = $esi->invoke('get', '/characters/{character_id}/', [
@@ -70,4 +70,5 @@ string $method, string $uri, array $uri_data = []
 First we provide the method (eg: `GET`, `POST`, `PUT`, `DELETE`), next the URI as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the data to place in URI values as an array. In the case of the URI `/characters/{character_id}/`, the second array is simply `['character_id' => 1477919642]` so that the `character_id` is replaced with the one in question.
 
 ## the response
-The result of this call, when we `var_dump` it should be: 
+When the call is made, the variable `$character_info` in our example will contain the response that we can use to extract data. The response itself is a PHP object, where you can extract values just as if you were working with class properties.
+For example; to get the 
