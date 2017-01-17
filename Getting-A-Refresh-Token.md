@@ -28,3 +28,15 @@ You now have the Client ID and Secret key you need on the token generator.
 Fill in the Client ID and Secret Key you have in the application you have just created. Be sure to select the correct scopes you want as well, and finally press the _Generate Login_ button.
 
 ![generatelogin](http://i.imgur.com/YAxWCVj.png)
+
+## login to eve online and authorize
+Press the _Login with EVEOnline_ button and make sure you are on the https://login.eveonline.com page and enter your EVE Online credentials. Once logged in, you will get the option to choose your character, confirm the authentication scopes, and finally press the _Authorize_ button at the bottom.
+
+![eveoauthorize](http://i.imgur.com/y7ureFa.png)
+
+Once authorized, the script you are hosting will receive the callback, and then make a call back to the EVE Online domain to [verify and receive](https://github.com/eveseat/eseye/blob/master/bin/index.php#L330-L348) your refresh token.
+
+## get the refresh token
+Once the process is complete, you will see the page with your new `refresh_token`. Be sure to copy the entire line as this can be a little long.
+
+![refresh](http://i.imgur.com/tNKXr1T.png)
