@@ -21,3 +21,10 @@ Great. As you can see, we need the Client ID and Secret Key. These can be obtain
 You will also need to provide the callback url on the developers site. This url is auto generated for you on the token generator page. So, just copy and page that one in. An example url is: `http://127.0.0.1:9009/index.php?action=eveonlinecallback`
 
 ![exampleapp](http://i.imgur.com/vTuGfLe.png)
+
+You now have the Client ID and Secret key you need on the token generator.
+
+## prepare the login button
+Fill in the Client ID and Secret Key you have in the application you have just created. Be sure to select the correct scopes you want as well, and finally press the _Generate Login_ button.
+
+![generatelogin](http://i.imgur.com/YAxWCVj.png)
