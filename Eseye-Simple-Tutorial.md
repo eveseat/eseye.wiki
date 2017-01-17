@@ -12,3 +12,8 @@ When the installation is complete (in the case of a fresh install), the current 
 `composer.json`, `composer.lock`, `vendor/`
 
 ![directory](http://i.imgur.com/nhPAHqv.png)
+
+Thats it! :)
+
+## getting a refresh token
+Before we get to actually writing code, we need to get a refresh token to use in the library. Do that by following this guide: [Getting-A-Refresh-Token]
