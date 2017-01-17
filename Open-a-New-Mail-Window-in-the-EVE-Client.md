@@ -58,3 +58,5 @@ $esi->setBody([
 ```
 
 Thats it! As the call gets invoked, you should see a new evemail window pop up in your client with the content you specified ;)
+
+![evemail](http://i.imgur.com/QZqELrl.png)
