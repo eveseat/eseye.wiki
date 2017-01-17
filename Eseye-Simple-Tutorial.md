@@ -49,3 +49,20 @@ Great. Finally, we instantiate a new `Eseye` instance with the authentication in
 ```php
 $esi = new \Seat\Eseye\Eseye($authentication);
 ```
+
+This leaves us with an ESI instance in the `$esi` variable ready to make calls with! Lets make a call now to get some character information.
+
+```php
+$character_info = $esi->invoke('get', '/characters/{character_id}/', [
+    'character_id' => 1477919642,
+]);
+```
+
+Ok, lets go through that one in a little more detail.
+
+## the `invoke()` call
+Calls are made to the ESI service using the `invoke()` method in an `Eseye` object. The `invoke()` method accepts 3 arguments as described below (or [this](https://github.com/eveseat/eseye/blob/master/src/Eseye.php#L248) line of code):
+
+```php
+string $method, string $uri, array $uri_data = []
+```
