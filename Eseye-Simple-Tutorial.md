@@ -50,7 +50,7 @@ Great. We instantiate a new `Eseye` instance with the authentication information
 $esi = new \Seat\Eseye\Eseye($authentication);
 ```
 
-This leaves us with an ESI instance in the `$esi` variable ready to make calls with! Lets make a call now to get some character information. For reference, the call itself is described on the EVE Swagger Interface [here](https://esi.tech.ccp.is/latest/#!/Character/get_characters_character_id).
+This leaves us with an ESI instance in the `$esi` variable ready to make calls with! Lets make a call now to get some character information. For reference, the call itself is described on the EVE Swagger Interface [here](https://esi.tech.ccp.is/latest/#!/Character/get_characters_character_id). Translating that into something Eseye will understand will look as follows:
 
 ```php
 $character_info = $esi->invoke('get', '/characters/{character_id}/', [
@@ -58,16 +58,22 @@ $character_info = $esi->invoke('get', '/characters/{character_id}/', [
 ]);
 ```
 
-Ok maybe that was a little fast ;) Lets go through that one in a little more detail.
+Lets take a closer look at the `invoke()` method to understand it better.
 
 ## the `invoke()` call
-Calls are made to the ESI service using the `invoke()` method in an `Eseye` object. The `invoke()` method accepts 3 arguments as described below (or [this](https://github.com/eveseat/eseye/blob/master/src/Eseye.php#L248) line of code):
+Calls are made to the ESI service using the `invoke()` method on an `Eseye` object. The `invoke()` method accepts 3 arguments as described below (or [this](https://github.com/eveseat/eseye/blob/master/src/Eseye.php#L248) line of code):
 
 ```php
 string $method, string $uri, array $uri_data = []
 ```
 
-First we provide the method (eg: `GET`, `POST`, `PUT`, `DELETE`), next the URI as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the data to place in URI values as an array. In the case of the URI `/characters/{character_id}/`, the second array is simply `['character_id' => 1477919642]` so that the `character_id` is replaced with the one in question.
+First we provide the method (eg: `GET`, `POST`, `PUT`, `DELETE`), next the URI as described on the [EVE Swagger Interface](https://esi.tech.ccp.is/latest/), and finally the data to place in URI values as an array. In the case of the URI `/characters/{character_id}/`, the second array is simply `['character_id' => 1477919642]` so that the `character_id` in the URI is replaced with 1477919642.
+
+To summarise; the definition according to ESI is using the `GET` method on the  `/characters/{character_id}/` uri. Considering what we just learnt about the `invoke()` method, it is then safe to assume that this will translate to:
+
+```php
+$esi->invoke('get', '/characters/{character_id}/', ['character_id' => 1477919642]);
+```
 
 ## the response
 When the call is made, the variable `$character_info` in our example will contain the response that we can use to extract data. The response itself is a PHP object, where you can extract values just as if you were working with class properties.
