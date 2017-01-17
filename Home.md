@@ -14,3 +14,6 @@ In the ESI world, this is slightly different and handled using an implicit OAuth
 What this really means for an API consumer, is that you need to get that refresh token before you can make any authenticated ESI calls. Admittedly, its not as easy as it used to be with the old XML api, but not an impossible problem to solve for API consumers.
 
 [Eseye](https://github.com/eveseat/eseye) includes a small helper that will allow you to easily generate a refresh tokens.
+
+# getting started
+Before you get started with making any API calls, it is *highly* advisable that you head over to the official Swagger documentation site for ESI. [https://esi.tech.ccp.is](https://esi.tech.ccp.is).
