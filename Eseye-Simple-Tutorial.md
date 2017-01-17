@@ -6,4 +6,4 @@ This page will walk through a simple example of using [Eseye](https://github.com
 The fist thing we need is to install [Eseye](https://github.com/eveseat/eseye) itself. Do this by following the following installation guide: [Installation](installation)
 
 ## getting a refresh token
-Before we get to actually writing code, we need to get a refresh token to use in the library. Do that by following this guide: [Getting-A-Refresh-Token]
+Before we get to actually writing code, we need to get a refresh token to use in the library. Do that by following this guide: [Getting-A-Refresh-Token](Getting-A-Refresh-Token)
