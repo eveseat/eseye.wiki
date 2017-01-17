@@ -9,4 +9,4 @@
 
 # Tutorials
 - [Eseye Simple Tutorial](Eseye-Simple-Tutorial)
-- [Open-a-New-Mail-Window-in-the-EVE-Client](Open-a-New-Mail-Window-in-the-EVE-Client)
+- [New Mail Window in the EVE Client](Open-a-New-Mail-Window-in-the-EVE-Client)
