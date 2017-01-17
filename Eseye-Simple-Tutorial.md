@@ -6,4 +6,30 @@ This page will walk through a simple example of using [Eseye](https://github.com
 The fist thing we need is to install [Eseye](https://github.com/eveseat/eseye) itself. Do this by following the following installation guide: [Installation](installation)
 
 ## getting a refresh token
-Before we get to actually writing code, we need to get a refresh token to use in the library. Do that by following this guide: [Getting A Refresh Token](Getting-A-Refresh-Token)
+Before we get to actually writing code, we need to get a Client ID, Secret key and a refresh token to use in the library. Do that by following this guide: [Getting A Refresh Token](Getting-A-Refresh-Token)
+
+## preparing for the script
+With all of the requirements met, lets start a simple example. We will begin by quickly talking about the basic steps/components we need. Those are:
+
+You need handy:
+- Your Client ID and Secret Key from the developers site.
+- A refresh token.
+
+We will use these by:
+- Including the composer autoloader.
+- Instantiating a new `EsiAuthentication` object with your Client ID, Secret Key and refresh token.
+- Instantiating a new `Eseye` object with the previously created `EsiAuthentication` object as argument.
+- Make some calls :D
+
+## finally, some code
+So lets start. As mentioned in the previous section, we need to have the autoloader included and the Client ID and Secret Key ready. Lets do that.
+
+```php
+<?php
+
+include 'vendor/autoload.php';
+
+$client_id = 'client_id_string';
+$secret_key = 'secret_key_string';
+$refresh_token = 'refresh_token_string';
+```
