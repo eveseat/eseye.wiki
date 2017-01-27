@@ -1,6 +1,6 @@
 ![SeAT](http://i.imgur.com/aPPOxSK.png)
 # Configuring Eseye
-Eseye can be configured a number of ways. Configuration for Eseye follows a singleton pattern, meaning that there can only ever exist one instance of the `Configuration` class in the lifetime of a php process.
+Configuration for Eseye follows a singleton pattern, meaning that there can only ever exist one instance of the `Configuration` class in the lifetime of a php process.
 
 ## configuration flow
 Generally, you will want to get the `Configuration` class and set any settings you want before instantiating a new `Eseye` instance.
