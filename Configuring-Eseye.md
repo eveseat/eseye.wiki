@@ -32,7 +32,7 @@ Lets look at a quick example to set the datasource for `Eseye`, as can be seen o
 ```php
 // Set configuration
 $configuration = \Seat\Eseye\Configuration::getInstance();
-$configuration-> datasource = 'singularity';
+$configuration->datasource = 'singularity';
 
 // Get an Eseye instance
 $esi = new \Seat\Eseye\Eseye;
