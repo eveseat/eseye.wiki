@@ -26,7 +26,7 @@ $configuration->logfile_location = '/var/log/eseye';
 $esi = new \Seat\Eseye\Eseye;
 ```
 
-## example setting logfile
+## example setting datasource
 Lets look at a quick example to set the datasource for `Eseye`, as can be seen on the [ESI Interface](https://esi.tech.ccp.is/latest/). The default for `Eseye` is `tranquility` and can be seen [here](https://github.com/eveseat/eseye/blob/master/src/Containers/EsiConfiguration.php#L45).
 
 ```php
