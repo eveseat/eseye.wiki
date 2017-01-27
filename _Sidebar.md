@@ -6,6 +6,7 @@
 # Guides
 - [Installation](installation)
 - [Getting A Refresh Token](Getting-A-Refresh-Token)
+- [Configuring Eseye](Configuring-Eseye)
 
 # Tutorials
 - [Eseye Simple Tutorial](Eseye-Simple-Tutorial)
