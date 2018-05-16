@@ -7,6 +7,7 @@
 - [Installation](installation)
 - [Getting A Refresh Token](Getting-A-Refresh-Token)
 - [Configuring Eseye](Configuring-Eseye)
+- [Handling Exceptions](Handling-Exceptions)
 
 # Tutorials
 - [Eseye Simple Tutorial](Eseye-Simple-Tutorial)
